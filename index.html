@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vending Machine</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="font-awesome-4.7.0/css/font-awesome.min.css" />
+  </head>
+  <body>
+
+    <a href="#cart" class="goToCart"
+      ><i class="fa fa-shopping-cart" aria-hidden="true"></i
+    ><span id="itemdisplay1">0</span></a>
+    <div class="container">
+      <h1>Vending Machine</h1>
+      <div id="productList"></div> <!--list of product-->
+      <div id="cart">
+        <h3 id="numberOfItemSelected">Product to be Add....</h3>
+        <h2>
+          Number of items : <span id="itemdisplay2">0</span>
+          <button class="clear" onclick="clearAll()">Clear Cart</button>
+        </h2>
+        <div>
+          <h2>
+            Total Cost : ₹<span id="totalCost">0.00</span>
+            <button class="pay" onclick="pay()">Pay</button>
+          </h2>
+        </div>
+        <div>
+          <input
+            type="text"
+            placeholder="Enter discount code"
+            id="discountCode"
+          />
+          <button class="applyButton" onclick="applyDiscount()">Apply Discount</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="overLay">
+      <div class="payOption">
+        <h3>Payment Options</h3>
+      <button class="button" onclick="processPayment('cash')" class="pay">
+        Pay with Cash
+      </button>
+      <button class="button" onclick="processPayment('gpay')" class="pay">
+        Pay with GPay
+      </button>
+      <button class="button" onclick="exitPayment()" class="pay">
+        Cancel Payment
+      </button>
+      <div id="dispatchMessage"></div>
+      </div>
+    </div>
+
+    <div id="qrCode"><div class="bgGpay"><img src="Image/QR.jpg" alt="QR Code"></div></div>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>

@@ -1,0 +1,299 @@
+body {
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Arial', sans-serif;
+    overflow-x: hidden;
+  }
+  .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: #ffecb3;
+    padding: 20px;
+    border-radius: 12px;
+  }
+  .product {
+    display: inline-block;
+    width: 150px;
+    padding: 30px;
+    text-align: center;
+    margin: 40px;
+    border: 2px solid #ffab40;
+    border-radius: 8px;
+    background-color: #ffe082;
+    transition: transform 0.3s;
+  }
+  .product:hover {
+    background-color: #ffd54f;
+    transform: scale(1.05);
+  }
+  .product img {
+    width: 100%;
+    border-radius: 4px;
+  }
+  .product p {
+    margin: 5px 0;
+    font-weight: bold;
+  }
+  .product input {
+    width: 60%;
+    padding: 5px;
+    margin-bottom: 10px;
+  }
+  .product button{
+    background-color: green;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: transform 0.3s;
+  }
+  .product button:hover{
+    background-color: darkgreen;
+    transform: scale(1.05);
+  }
+  .clear{
+    background-color: red;
+    font-weight: bold;
+    font-size: medium;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition:transform 0.3s;
+  }
+  .clear:hover{
+    background-color: lightcoral;
+    transform: translateY(-2px);
+  }
+  .pay {
+    background-color: green;
+    font-weight: bold;
+    font-size: medium;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition:transform 0.3s;
+  }
+  .pay:hover {
+    background-color: lightgreen;
+    transform: translateY(-2px);
+  }
+  #discountCode {
+    background-color: #ffe082;
+    color: black;
+    padding: 10px 15px;
+    border: 2px solid #ffab40;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+    margin: 15px 0;
+  }
+  .applyButton {
+    font-weight: bold;
+    font-size: small;
+    background-color: blue;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition:transform 0.3s;
+  }
+  .applyButton:hover {
+    color: black;
+    background-color: lightblue;
+    transform: translateY(-2px);
+  }
+  #cart{
+    background-color: #ffe082;
+    border: 2px solid #ffab40;
+    border-radius: 12px;
+    padding: 30px 200px;
+    margin: 40px;
+  }
+  #numberOfItemSelected{
+    border: 2px solid #ffab40;
+    border-radius: 12px;
+    padding: 20px;
+  }
+  #numberOfItemSelected li{
+    list-style-type: number;
+  }
+  .goToCart {
+    font-size: 2.5rem;
+    position: fixed;
+    top: 20px;
+    right: 10px;
+    text-decoration: none;
+    z-index: 1;
+  }
+  .goToCart :hover{
+    transform: translateY(-4px);
+  }
+  .goToCart span{
+    font-size: medium;
+    color: red;
+    font-weight: bold
+  }
+  .overLay{
+    display: none;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    z-index: 2;
+    color: white; 
+    background: rgba(0, 0, 0, 0.6);
+    height: 100vh;
+    width: 100vw;
+  }
+  .payOption{
+    text-align: center;
+    padding: 20px;
+    background-color: black;
+    border-radius: 20px;
+  }
+  .payOption button{
+    margin: 20px;
+    padding: 20px;
+    font-weight: bold;
+    border: solid 2px red;
+    background-color: greenyellow;
+    color: black  ;
+  }
+  .payOption button:hover{
+    border-color: darkgreen;
+    background-color: lightgreen;
+    transform: translateY(-2px);
+    cursor: pointer;
+  }
+  .message {
+    margin-top: 20px;
+    font-size: 16px;
+    color: green;
+    text-align: center;
+    font-style: italic; 
+  }
+  #exit{
+    background-color: red;
+    border-radius: 10px;
+    border: none;
+  }
+  #exit:hover{
+    background-color: lightcoral;
+    transform: translateY(-2px);
+    cursor: pointer;
+  }
+  #qrCode{
+    display: none;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    z-index: 1;
+    color: white; 
+    background: rgba(0, 0, 0, 0.6);
+    height: 100vh;
+    width: 100vw;
+  }
+  #qrCode img{
+    height: 300px;
+    width: 300px;
+  }
+  .bgGpay{
+    position: fixed;
+    background-color: black;
+    border-radius: 20px;
+    padding: 50px;
+  }
+  @media (max-width: 768px) {
+    body {
+        overflow-x: hidden;
+    }
+    .container {
+        padding: 10px;
+    }
+    .product {
+        margin: 20px 80px;
+    }
+    #cart {
+        width: 90%;
+        padding: 20px;
+    }
+    #discountCode {
+      padding: 10px 5px;
+      font-size: 14px;
+      margin: 15px 0;
+    }
+    .applyButton {
+      padding: 12px 10px;
+      margin-bottom: 20px;
+    }
+    .clear{
+      font-size: small;
+      padding: 12px 20px;
+    }
+  .overLay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+  }
+  .payOption {
+    width: 80%; 
+    padding: 15px;
+    display: flex;
+    flex-wrap: wrap; 
+    align-items: center;
+    justify-content: center;
+  }
+  .payOption button {
+    width: 100%; 
+    padding: 15px;
+    font-size: 16px;
+  }
+  .message {
+    font-size: 14px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+  }
+  #dispatchMessage{
+    width: 100%;
+  }
+  #exit {
+    width: 100%;
+    padding: 10px;
+  }
+  #qrCode{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+  }
+  #qrCode img {
+    height: 250px;
+    width: 250px;
+  }
+  .bgGpay {
+    padding: 30px;
+    margin: 0;
+  }
+  }
